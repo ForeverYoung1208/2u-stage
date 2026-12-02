@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "twou-templates-remote": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://192.168.0.67:7010/mcp",
+        "--allow-http",
+        "--transport",
+        "http-only"
+      ]
+    }
+  }
+}
